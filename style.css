@@ -1,0 +1,172 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Segoe UI;
+}
+
+/* ================= LOGIN PAGE ================= */
+
+body{
+  background:#1e40af;
+}
+
+.login-container{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.login-box{
+  background:white;
+  padding:40px;
+  width:350px;
+  border-radius:12px;
+  text-align:center;
+  box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.login-box h2{
+  margin-bottom:20px;
+}
+
+.login-box input{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border:1px solid #cbd5e1;
+  border-radius:6px;
+}
+
+.login-box button{
+  width:100%;
+  padding:12px;
+  background:#2563eb;
+  color:white;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.login-box button:hover{
+  background:#1d4ed8;
+}
+
+.login-box p{
+  margin-top:10px;
+}
+
+/* ================= CRM LAYOUT ================= */
+
+.crm{
+  display:none;
+  height:100vh;
+  background:#f1f5f9;
+}
+
+.sidebar{
+  width:240px;
+  background:#0f172a;
+  color:rgb(37, 199, 99);
+  padding:20px;
+  height:100vh;
+  position:fixed;
+}
+
+.sidebar h2{
+  margin-bottom:30px;
+}
+
+.sidebar button{
+  width:100%;
+  padding:12px;
+  margin-bottom:10px;
+  border:none;
+  background:#98ca1b;
+  color:white;
+  cursor:pointer;
+  border-radius:6px;
+}
+
+.sidebar button:hover{
+  background:#138dcf;
+}
+
+
+.main{
+  margin-left:240px;
+  padding:30px;
+}
+
+.page{
+  display:none;
+}
+
+.active{
+  display:block;
+}
+
+.form-box{
+  background:white;
+  padding:25px;
+  border-radius:10px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.05);
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px;
+}
+
+.form-box input,
+.form-box select{
+  padding:10px;
+  border:1px solid #cbd5e1;
+  border-radius:6px;
+}
+
+.form-box button{
+  grid-column:span 2;
+  padding:12px;
+  background:#2563eb;
+  color:white;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.form-box button:hover{
+  background:#1d4ed8;
+}
+
+table{
+  width:100%;
+  background:white;
+  border-collapse:collapse;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+th,td{
+  padding:15px;
+  border-bottom:1px solid #e2e8f0;
+}
+
+th{
+  background:#f8fafc;
+}
+
+.dashboard-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:20px;
+}
+
+.card{
+  background:rgb(15, 163, 136);
+  padding:25px;
+  border-radius:10px;
+  text-align:center;
+  box-shadow:0 5px 15px rgba(0,0,0,0.05);
+  font-weight:bold;
+}

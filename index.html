@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Mini CRM Professional</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= LOGIN PAGE ================= -->
+
+<div class="login-container" id="loginPage">
+  <div class="login-box">
+    <h2 id="formTitle"> Mini CRM Login</h2>
+
+    <input id="nameField" placeholder="Full Name" style="display:none">
+    <input id="emailField" placeholder="Email">
+    <input type="password" id="passwordField" placeholder="Password">
+
+    <button onclick="handleAuth()">Login</button>
+
+    <p id="toggleText">
+      Don't have account?
+      <a href="#" onclick="toggleAuth()">Create Account</a>
+    </p>
+  </div>
+</div>
+
+<!-- ================= CRM SYSTEM ================= -->
+
+<div class="crm" id="crmSystem">
+
+  <div class="sidebar">
+    <h2>Mini CRM</h2>
+    <button onclick="showPage('addLead')">Add Lead</button>
+    <button onclick="showPage('leadList')">Lead List</button>
+    <button onclick="showPage('dashboard')">Dashboard</button>
+    <button onclick="logout()">Logout</button>
+  </div>
+
+  <div class="main">
+
+    <!-- ADD LEAD -->
+    <div id="addLead" class="page active">
+      <h1>Add Lead</h1>
+
+      <div class="form-box">
+        <input id="leadName" placeholder="Name">
+        <input id="leadEmail" placeholder="Email">
+
+        <input id="leadSource" placeholder="Source">
+        <select id="leadStatus">
+          <option>New</option>
+          <option>Contacted</option>
+          <option>Converted</option>
+        </select>
+
+        <button onclick="addLead()">Save Lead</button>
+      </div>
+    </div>
+
+    <!-- LEAD LIST -->
+    <div id="leadList" class="page">
+      <h1>Lead List</h1>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Source</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="leadTable"></tbody>
+      </table>
+    </div>
+
+    <!-- DASHBOARD -->
+    <div id="dashboard" class="page">
+      <h1>Dashboard</h1>
+
+      <div class="dashboard-grid">
+        <div class="card" id="totalCard">Total: 0</div>
+        <div class="card" id="newCard">New: 0</div>
+        <div class="card" id="contactedCard">Contacted: 0</div>
+        <div class="card" id="convertedCard">Converted: 0</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
